@@ -1,3 +1,9 @@
 .*.cache
 
 .ruby-lsp
+
+.venv
+
+node_modules
+
+*.jar
